@@ -31,28 +31,29 @@ The architecture of the Annotation System follows a modular design, with key com
 ### 6. **Stopping Conditions**
    - Define conditions for stopping the iterative annotation process.
    - Examples include `AcceptanceRateCondition` and other custom conditions.
+###
 
-## Components
+### Components
 
-### Sample Types
+#### Sample Types
 
 1. **TextClassificationSample**: A sample for text classification tasks, containing a text and a classification annotation (`ClassificationAnnotation`).
 2. **SequenceToSequenceSample**: A sample for sequence labeling tasks, containing a text and a sequence of span-based labels (`SequenceLabelAnnotation`).
 
-### Annotation Types
+#### Annotation Types
 
 1. **ClassificationAnnotation**: Represents annotations for text classification tasks. The label is a single value (e.g., "positive", "negative").
 2. **SequenceLabelAnnotation**: Represents annotations for sequence labeling tasks. The label is a list of tuples, where each tuple contains a start index, an end index, and a label.
 
-### Stopping Conditions
+#### Stopping Conditions
 
 1. **AcceptanceRateCondition**: A stopping condition based on the acceptance rate of annotations. The process stops when the acceptance rate meets or exceeds a given threshold.
 
-### Sample Selectors
+#### Sample Selectors
 
 1. **RandomSampleSelector**: A sample selector that selects samples randomly from the pool of unannotated samples.
 
-### Model Interface
+#### Model Interface
 
 The models that annotate samples must implement the `IModel` interface. Models are expected to:
 - **finetune**: Fine-tune the model using annotated data.
