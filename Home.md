@@ -23,31 +23,31 @@ With the inclusion of a **Streamlit-based graphical user interface (GUI)**, the 
 
 The architecture of the Annotation System follows a modular design, with key components:
 
-### 1. **Annotation Controller**
+#### 1. **Annotation Controller**
    - Manages the overall annotation process.
    - Coordinates the iterative fine-tuning of models and annotation of data.
    - Evaluates stopping conditions to determine when the annotation process should stop.
 
-### 2. **Sample Selector**
+#### 2. **Sample Selector**
    - Responsible for selecting samples for annotation based on a specific strategy.
    - Examples include random selection (`RandomSampleSelector`).
 
-### 3. **Sample Types**
+#### 3. **Sample Types**
    - Define the structure of the samples to be annotated.
    - Examples include `TextClassificationSample` (for text classification) and `SequenceToSequenceSample` (for sequence labeling).
 
-### 4. **Annotation Types**
+#### 4. **Annotation Types**
    - Define the annotation structure for different tasks.
    - Examples include `ClassificationAnnotation` (for text classification) and `SequenceLabelAnnotation` (for sequence labeling).
 
-### 5. **Model Interface**
+#### 5. **Model Interface**
    - Models used for annotation are required to implement the `IModel` interface.
    - Models must have the ability to fine-tune on annotated data and generate annotations for new samples.
 
-### 6. **Stopping Conditions**
+#### 6. **Stopping Conditions**
    - Define conditions for stopping the iterative annotation process.
    - Examples include `AcceptanceRateCondition` and other custom conditions.
-### 7. **DAO**
+#### 7. **DAO**
     - Responsible for all the communication with the database.
     - A sample concrete istance is already implemented for MongoDB
 
