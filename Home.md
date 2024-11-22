@@ -31,7 +31,9 @@ The architecture of the Annotation System follows a modular design, with key com
 ### 6. **Stopping Conditions**
    - Define conditions for stopping the iterative annotation process.
    - Examples include `AcceptanceRateCondition` and other custom conditions.
-###
+### 7. **DAO**
+    - Responsible for all the communication with the database.
+    - A sample concrete istance is already implemented for MongoDB
 
 ### Components
 
