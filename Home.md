@@ -2,8 +2,6 @@
 
 ## Description
 
-### Overview
-
 The **STAS System** is a modular framework designed to facilitate the iterative annotation process for machine learning tasks such as text classification and sequence labeling. This system automates the annotation process by allowing machine learning models to label data, which can then be reviewed and validated by human annotators. The system provides a flexible architecture for managing sample selection, annotation, stopping conditions, and iterative fine-tuning of models.
 
 With the inclusion of a **Streamlit-based graphical user interface (GUI)**, the system allows users to interact with the application, manage the annotation process, validate annotations, and upload datasets through an intuitive web interface.
