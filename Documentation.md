@@ -105,33 +105,108 @@ You can upload datasets in CSV or JSON format directly through the Streamlit int
 
 ## System Architecture
 
+
+![image](https://github.com/user-attachments/assets/48298b51-abda-4f87-bba8-6ce9402e6d10)
+### System Architecture Overview
+
+The diagram illustrates the system architecture for an annotation framework designed to automate and streamline data annotation workflows. The architecture is organized into layers and components, emphasizing modularity, scalability, and extensibility.
+
+---
+
+### **Core Layer**
+
+At the center of the architecture lies the **Core Layer**, which defines the interfaces and key classes essential for the framework. These elements provide the foundation for interactions between various system components:
+
+1. **ISample**: 
+   - Represents the core structure for a sample (e.g., text, image, or sequence) to be processed.
+   - Serves as the central unit that connects other components.
+
+2. **IMetric**:
+   - Defines evaluation metrics for annotation and model performance.
+
+3. **IModel**:
+   - Provides the interface for models that support annotation tasks, such as classification or sequence labeling.
+
+4. **ISampleSelector**:
+   - Governs the selection of samples for annotation or further processing based on criteria.
+
+5. **IAnnotation**:
+   - Encapsulates annotation logic for various types of data (e.g., text classification, sequence labeling).
+
+6. **ILogger**:
+   - Manages logging functionalities to track operations and debug issues.
+
+7. **IStopCondition**:
+   - Determines termination criteria for processes like training or annotation loops.
+
+8. **Serializable**:
+   - Supports data serialization and deserialization for storage or transfer.
+
+---
+
+### **Functional Components**
+
+Surrounding the core layer are functional components that interact with the core classes and implement specific system functionalities:
+
+1. **Annotator**:
+   - Handles the execution of annotation tasks, leveraging models and sample selectors.
+
+2. **Iteration**:
+   - Manages the iterative process of model training and sample annotation.
+
+3. **SampleFactory**:
+   - Creates instances of specific sample types such as `TextClassificationSample` or `SequenceClassificationSample`.
+
+4. **Samples**:
+   - Specialized implementations of `ISample`, tailored for specific tasks:
+     - **TextClassificationSample**: Designed for text classification tasks.
+     - **SequenceClassificationSample**: Handles sequence-based tasks like Named Entity Recognition (NER).
+    - Implement one for your specific task
+
+---
+
+### **Data Handling Layer**
+
+The **Data Handling Layer** ensures seamless data management and configuration:
+
+1. **DatasetLoader**:
+   - Responsible for loading datasets into the system for processing.
+
+2. **ConfigLoader**:
+   - Parses and loads configuration settings required for system operation.
+
+3. **MongoDAO**:
+   - Provides database access and data persistence using MongoDB.
+
+---
+
+### **Controller Layer**
+
+The **AnnotationController** serves as the system orchestrator:
+- Coordinates between different components to execute workflows.
+- Ensures smooth interaction between the application and annotation logic.
+
+---
+
+### **Application Layer**
+
+The **Application Layer** is the interface for users or external systems interacting with the framework. It provides:
+- APIs for initiating annotation tasks.
+- Monitoring and management tools to oversee the workflow.
+
+---
+
+### **Key Features**
+
+- **Modularity**: The framework is designed with clearly defined interfaces to support easy extension and customization.
+- **Scalability**: Capable of handling large datasets and iterative workflows.
+- **Extensibility**: Allows the addition of new sample types, models, and metrics with minimal disruption.
+
+---
+
+This architecture ensures the system is robust, maintainable, and adaptable to a wide variety of annotation and machine learning tasks.
+
 The architecture of the Annotation System follows a modular design, with key components:
-
-### 1. **Annotation Controller**
-   - Manages the overall annotation process.
-   - Coordinates the iterative fine-tuning of models and annotation of data.
-   - Evaluates stopping conditions to determine when the annotation process should stop.
-
-### 2. **Sample Selector**
-   - Responsible for selecting samples for annotation based on a specific strategy.
-   - Examples include random selection (`RandomSampleSelector`).
-
-### 3. **Sample Types**
-   - Define the structure of the samples to be annotated.
-   - Examples include `TextClassificationSample` (for text classification) and `SequenceToSequenceSample` (for sequence labeling).
-
-### 4. **Annotation Types**
-   - Define the annotation structure for different tasks.
-   - Examples include `ClassificationAnnotation` (for text classification) and `SequenceLabelAnnotation` (for sequence labeling).
-
-### 5. **Model Interface**
-   - Models used for annotation are required to implement the `IModel` interface.
-   - Models must have the ability to fine-tune on annotated data and generate annotations for new samples.
-
-### 6. **Stopping Conditions**
-   - Define conditions for stopping the iterative annotation process.
-   - Examples include `AcceptanceRateCondition` and other custom conditions.
-
 ## Components
 
 ### Sample Types
