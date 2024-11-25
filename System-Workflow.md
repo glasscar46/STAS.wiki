@@ -1,5 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/d8e38c76-1e22-42d5-82bd-8262105307df)
+![image](https://github.com/user-attachments/assets/1d35b17d-4077-46bd-9276-b41ed0b9250e)
+
 
 This page outlines the detailed workflow of the system, which is designed to process, annotate, validate, and train machine learning models in an iterative and systematic manner. The workflow is divided into three main stages: the **Initial Stage**, **Annotation and Validation**, and **Model Deployment and Iteration**. Each stage plays a vital role in ensuring the efficiency and accuracy of the system's outcomes.
 
