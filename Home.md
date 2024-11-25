@@ -27,6 +27,7 @@ With the inclusion of a **Streamlit-based graphical user interface (GUI)**, the 
 - [Extending the Annotation System](#Extending-the-Annotation-System)
 - [Contributing](#contributing)
 - [License](#license)
+- [Additional Information](Additional-Information)
 
 ## Installation
 
@@ -480,5 +481,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) f
 
 ## Additional Information
 - [User Manual](https://github.com/glasscar46/STAS/wiki/Manual)
-- [System Workflow](https://github.com/glasscar46/STAS/wiki/Workflow)
+- [System Workflow](https://github.com/glasscar46/STAS/wiki/System-Workflow)
 - [Data Model](https://github.com/glasscar46/STAS/wiki/Data-Model)
+- [Project Structure](https://github.com/glasscar46/STAS/wiki/Proect-Structure)
