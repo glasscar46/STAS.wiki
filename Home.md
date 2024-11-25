@@ -478,3 +478,7 @@ We welcome contributions to the Annotation System. If you have an idea for a fea
 This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
 
 
+## Additional Information
+- [User Manual](Manual.md)
+- [System Workflow](workflow.md)
+- [Data Model](data_model.md)
