@@ -93,3 +93,6 @@ The final stage involves fine-tuning a clean model, preparing datasets, and depl
 
 5. **Scalability**:
    - The workflow is designed to handle large datasets by splitting them into manageable subsets.
+
+![image](https://github.com/user-attachments/assets/60b926b6-0ecc-44f5-9986-a9e30ca95e7f)
+
