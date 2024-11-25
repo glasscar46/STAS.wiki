@@ -483,4 +483,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) f
 - [User Manual](https://github.com/glasscar46/STAS/wiki/Manual)
 - [System Workflow](https://github.com/glasscar46/STAS/wiki/System-Workflow)
 - [Data Model](https://github.com/glasscar46/STAS/wiki/Data-Model)
-- [Project Structure](https://github.com/glasscar46/STAS/wiki/Proect-Structure)
+- [Project Structure](https://github.com/glasscar46/STAS/wiki/Project-Structure)
