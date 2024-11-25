@@ -479,6 +479,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) f
 
 
 ## Additional Information
-- [User Manual](Manual.md)
-- [System Workflow](workflow.md)
-- [Data Model](data_model.md)
+- [User Manual](https://github.com/glasscar46/STAS/wiki/Manual)
+- [System Workflow](https://github.com/glasscar46/STAS/wiki/Workflow)
+- [Data Model](https://github.com/glasscar46/STAS/wiki/Data-Model)
