@@ -1,6 +1,4 @@
 The workflow is divided into three main stages: the **Initial Stage**, **Annotation and Validation**, and **Model Deployment and Iteration**. Each stage plays a vital role in ensuring the efficiency and accuracy of the system's outcomes.
-
-![image](https://github.com/user-attachments/assets/1d35b17d-4077-46bd-9276-b41ed0b9250e)
 ---
 
 ## **1. Initial Stage**
