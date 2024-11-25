@@ -1,4 +1,6 @@
 
+![Flowchart](https://github.com/user-attachments/assets/d8e38c76-1e22-42d5-82bd-8262105307df)
+
 This page outlines the detailed workflow of the system, which is designed to process, annotate, validate, and train machine learning models in an iterative and systematic manner. The workflow is divided into three main stages: the **Initial Stage**, **Annotation and Validation**, and **Model Deployment and Iteration**. Each stage plays a vital role in ensuring the efficiency and accuracy of the system's outcomes.
 
 ---
@@ -93,14 +95,3 @@ The final stage involves fine-tuning a clean model, preparing datasets, and depl
 
 5. **Scalability**:
    - The workflow is designed to handle large datasets by splitting them into manageable subsets.
-
----
-
-## **Conclusion**
-
-The system workflow is a robust and efficient process for annotating data, training machine learning models, and ensuring high-quality outcomes. By combining automation, human expertise, and iterative refinement, the system achieves optimal model performance while maintaining data integrity.
-
-For further details, refer to the following sections:
-- [[Annotation Pipeline](https://chatgpt.com/c/6743ec28-9b2c-8005-b0f8-a0148bfb719a#)](#)
-- [[Model Fine-Tuning Process](https://chatgpt.com/c/6743ec28-9b2c-8005-b0f8-a0148bfb719a#)](#)
-- [[Stopping Condition Criteria](https://chatgpt.com/c/6743ec28-9b2c-8005-b0f8-a0148bfb719a#)](#)
