@@ -27,7 +27,7 @@ With the inclusion of a **Streamlit-based graphical user interface (GUI)**, the 
 - [Extending the Annotation System](#Extending-the-Annotation-System)
 - [Contributing](#contributing)
 - [License](#license)
-- [Additional Information](Additional-Information)
+- [Additional Information](#Additional-Information)
 
 ## Installation
 
