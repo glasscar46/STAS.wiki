@@ -5,7 +5,6 @@ The workflow is divided into three main stages: the **Initial Stage**, **Annotat
 
 This phase is conducted outside the system to set up the foundational datasets required for subsequent operations. 
 
-### **Steps**
 1. **Start Select Alpha Set**: 
    - A subset of the dataset, referred to as the Alpha Set, is selected to serve as the starting point for the system.
    - This set typically consists of data samples that are diverse and representative of the overall dataset.
@@ -23,7 +22,6 @@ This phase is conducted outside the system to set up the foundational datasets r
 
 This stage focuses on automating and validating data annotations while fine-tuning the machine learning model with the processed data. It is a cyclical process, ensuring that the model improves over multiple iterations.
 
-### **Steps**
 1. **Automate Annotation on New Subset**:
    - The system applies pre-trained models or algorithms to automatically annotate a new subset of the data.
    - This reduces manual workload and speeds up the annotation process.
@@ -51,7 +49,6 @@ This stage focuses on automating and validating data annotations while fine-tuni
 
 The final stage involves fine-tuning a clean model, preparing datasets, and deploying the final model for use. This stage concludes the iterative workflow.
 
-### **Steps**
 1. **Fine-Tune Clean Model with T-Set**:
    - A fresh, clean version of the model is fine-tuned using the complete T-Set.
 
