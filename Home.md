@@ -1,3 +1,6 @@
+# Semi-Automatic Text Annotation System
+
+## Table of contents
 - [Description](https://github.com/glasscar46/STAS/wiki/Description)
 - [Project Vision](https://github.com/glasscar46/STAS/wiki/Project-Vision)
 - [Project Structure](https://github.com/glasscar46/STAS/wiki/Project-Structure)
