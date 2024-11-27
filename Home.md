@@ -3,4 +3,4 @@
 - [System Workflow](https://github.com/glasscar46/STAS/wiki/System-Workflow)
 - [Data Model](https://github.com/glasscar46/STAS/wiki/Data-Model)
 - [Project Structure](https://github.com/glasscar46/STAS/wiki/Project-Structure)
-- [Tecnical-Documentations](https://github.com/glasscar46/STAS/wiki/Tecnical-Documentations)
+- [Tecnical Documentations](https://github.com/glasscar46/STAS/wiki/Tecnical-Documentations)
