@@ -2,8 +2,8 @@
 
 - [Installation](#installation)
 - [Requirements](#Requirements)
-  - [Functional Requirements](Functional-Requirements)
-  - [Non-Functional Requirements](Non-Functional-Requirements)
+  - [Functional Requirements](#Functional-Requirements)
+  - [Non-Functional Requirements](#Non-Functional-Requirements)
 - [Usage](#usage)
 - [System Architecture](#system-architecture)
 - [Components](#components)
