@@ -1,6 +1,9 @@
 ## Table of Contents
 
 - [Installation](#installation)
+- [Requirements](#Requirements)
+  - [Functional Requirements](Functional-Requirements)
+  - [Non-Functional Requirements](Non-Functional-Requirements)
 - [Usage](#usage)
 - [System Architecture](#system-architecture)
 - [Components](#components)
@@ -13,6 +16,60 @@
 - [Extending the Annotation System](#Extending-the-Annotation-System)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Requirements
+### Functional Requirements
+- #### Annotation Process Management:
+
+  - The system must manage the iterative annotation process, including sample selection, model fine-tuning, annotation generation, and validation.
+  - The system must validate annotations and track their status (valid or invalid).
+  - The system must evaluate and track the completion of each iteration.
+  - The system must evaluate stopping conditions to determine when the annotation process should stop.
+  - The system must persist the experiment state, including iteration details, sample annotations, and model states.
+- #### Iteration Management:
+
+  - The system must be capable of running multiple iterations (up to a configurable maximum).
+  - The system must process samples in each iteration, fine-tune the model, generate annotations, and validate them.
+  - The system must be able to handle the transition between iterations, ending one iteration and starting another as needed.
+
+- #### Model Fine-Tuning:
+
+  - The system must fine-tune the model based on annotated samples before generating annotations.
+  - The fine-tuning process should be handled asynchronously to prevent blocking the main process.
+- #### Annotation Validation:
+
+  - The system must allow for the validation of annotations (marking them as valid or invalid).
+  - The system should store both validated annotations and their status.
+- #### Evaluation of Stopping Conditions:
+
+  - The system must evaluate stopping conditions after each iteration and determine if the process should be concluded based on predefined rules (e.g., maximum iterations, completion of annotations).
+- #### Metric Evaluation:
+
+  - After completing the annotation process, the system should evaluate the quality of generated annotations using predefined metrics.
+The system should save evaluation metrics in a structured format (e.g., JSON).
+
+### Non-Functional Requirements
+
+- #### Performance:
+
+  - The system should handle large volumes of data efficiently. The iteration process should be parallelized to maximize throughput without overloading the system.
+  - The system must handle annotation and model fine-tuning in a background thread to ensure the main process remains responsive.
+- #### Scalability:
+
+  - The system should be scalable, able to handle different sample sizes and multiple iterations. It should be capable of working with growing datasets and evolving annotation needs.
+
+- #### Reliability:
+
+  - The system must ensure the persistence of annotation and model data, even if an error occurs. Annotations should not be lost during the process.
+  - The system should handle errors gracefully and continue operating even after failures, such as database issues or unavailable samples.
+
+- #### Extensibility:
+  - The system should be easily extensible to support new stopping conditions, metrics, or model types without significant changes to the core logic.
+  - The system should support the addition of new features, such as additional validation methods or different sample selection strategies.
+
+- #### Security:
+  - The system should secure access to the database and model data, ensuring that sensitive information is not exposed.
+
 
 ## Installation
 
